@@ -17,7 +17,7 @@
         <visual>
             <origin xyz="0.0573343 -0.0691426 0.00134516" rpy="0 -0 3.14159"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/fastbot_chassis.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/base_link.stl"/>
             </geometry>
             <material name="fastbot_chassis_material">
                 <color rgba="0.262745 0.282353 0.301961 1.0"/>
@@ -26,7 +26,7 @@
         <collision>
             <origin xyz="0.0573343 -0.0691426 0.00134516" rpy="0 -0 3.14159"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/fastbot_chassis.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/base_link.stl"/>
             </geometry>
         </collision>
     </link>
@@ -83,7 +83,7 @@
         <visual>
             <origin xyz="0.1135 0.0162 0.1039" rpy="1.5708 1.5708 0"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1__2.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1.stl"/>
             </geometry>
             <material name="wheel_d65x25_v1_2_material">
                 <color rgba="1 0.933333 0.133333 1.0"/>
@@ -92,7 +92,7 @@
         <collision>
             <origin xyz="0.1135 0.0162 0.1039" rpy="1.5708 1.5708 0"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1__2.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1.stl"/>
             </geometry>
         </collision>
     </link>
@@ -149,7 +149,7 @@
         <visual>
             <origin xyz="0.1135 0.0162 0.1039" rpy="1.5708 1.5708 0"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1__2.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1.stl"/>
             </geometry>
             <material name="wheel_d65x25_v1_3_material">
                 <color rgba="1 0.933333 0.133333 1.0"/>
@@ -158,7 +158,7 @@
         <collision>
             <origin xyz="0.1135 0.0162 0.1039" rpy="1.5708 1.5708 0"/>
             <geometry>
-                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1__2.stl"/>
+                <mesh filename="package://fastbot_description/onshape/assets/wheel_d65x25_v1.stl"/>
             </geometry>
         </collision>
         <!-- Part wheel_d65x25_v1_4 -->
@@ -295,5 +295,7 @@
     </joint>
 
   </xacro:macro>
+
+  <xacro:fastbot_body robot_name="fastbot"/>
 
 </robot>
